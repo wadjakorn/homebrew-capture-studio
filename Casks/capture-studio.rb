@@ -10,7 +10,7 @@ cask "capture-studio" do
   # Apple-silicon only for now (self-signed, not notarized — see the project's
   # RELEASING.md). The CI workflow update-cask.yml rewrites version + sha256 on
   # each published release.
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "CaptureStudio.app"
