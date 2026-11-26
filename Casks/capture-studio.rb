@@ -1,6 +1,6 @@
 cask "capture-studio" do
-  version "0.3.0"
-  sha256 "dfaa71b15a404a8066821a764c73b33aa31a5af5cf6cb56845d62832ab161945"
+  version "0.3.1"
+  sha256 "4874b932dde7c0457f2c445516f09aee13b8eb111c0299dcf2d98718014959c2"
 
   url "https://github.com/wadjakorn/capture-studio/releases/download/v#{version}/CaptureStudio-#{version}.dmg"
   name "Capture Studio"
